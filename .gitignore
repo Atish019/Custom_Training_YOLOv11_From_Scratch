@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Model files (large files - use Git LFS if needed)
+*.pt
+*.pth
+*.onnx
+*.torchscript
+
+# Dataset folders
+datasets/
+data/
+
+# Training outputs
+runs/
+training_results.zip
+
+# Roboflow API
+roboflow_config.json
+
+# AWS credentials
+.aws/
+*.pem
+
+# Docker
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploaded/temporary files
+uploads/
+temp/
+*.jpg
+*.jpeg
+*.png
+*.gif
+!templates/*.png
+!static/*.png
